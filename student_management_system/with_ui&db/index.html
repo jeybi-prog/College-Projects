@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Student Management</title>
+</head>
+
+<body>
+
+    <div class="app">
+
+
+        <!-- ================= SIDEBAR ================= -->
+        <aside class="sidebar">
+
+            <div class="profile">
+                <div class="profileIcon">
+                    Admin
+                </div>
+
+                <h2>Student System</h2>
+                <p>Management</p>
+            </div>
+
+
+            <nav class="navigation">
+                <button class="dashboardBtn"
+                        id = "dashboardBtn">
+                    🏠 Dashboard
+                </button>
+
+                <button class="studentsBtn"
+                        id = "studentsBtn">
+                    👨‍🎓 Students
+                </button>
+
+                <button class="settingsBtn"
+                        id = "settingsBtn">
+                    ⚙️ Settings
+                </button>
+
+            </nav>
+
+
+            <button id="logoutBtn" class="logoutBtn">
+                🚪 Logout
+            </button>
+
+        </aside>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+        <main class="mainContent">
+             <!-- Dashboard Page -->
+            <section id="dashboardPage">
+    
+                <div class="pageHeader">
+                    <h1>Dashboard</h1>
+                    <p>Welcome to your Student Management System.</p>
+                </div>
+    
+                <div class="dashboardWelcome">
+    
+                    <h2>Welcome back! 👋</h2>
+    
+                    <p>Manage your students and records from one place.</p>
+    
+                </div>
+
+                <!-- Dashboard Summary Cards -->
+                <div class = "summaryCards">
+                    <div class = "summaryCard">
+                        <div class = "summaryIcon">
+                        </div>
+
+                        <div>
+                            <p>Total Students</p>
+                            <h3 id = "totalStudents">0</h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class = "summaryCard">
+                        <div class = "summaryIcon">
+
+                        </div>
+
+                        <div>
+                            <p>Total Courses</p>
+                            <h3 id = "totalCourses"></h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class = "summaryCard">
+                        <div class = "summaryIcon">
+                            ✅
+                        </div>
+
+                        <div>
+                            <p>System Status</p>
+                            <h3>Active</h3>
+                        </div>
+
+                    </div>
+
+                </div> 
+
+                <!-- Recent Students -->
+                <div class="recentStudents">
+
+                    <div class="recentStudentsHeader">
+
+                        <div>
+                            <h2>Recent Students</h2>
+                            <p>Recently added student records.</p>
+                        </div>
+
+                    </div>
+
+                    <div id="recentStudentsList">
+
+                        <p class="emptyRecentStudents">
+                            No students added yet.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Quick Actions -->
+                <div class="quickActions">
+
+                    <div class="quickActionsHeader">
+                        <h2>Quick Actions</h2>
+                        <p>Quickly access common tasks.</p>
+                    </div>
+
+                    <div class="quickActionsButtons">
+
+                        <button id="quickAddStudentBtn">
+                            👨‍🎓 Add Student
+                        </button>
+
+                        <button id="quickStudentsBtn">
+                            📋 View Students
+                        </button>
+
+                    </div>
+
+                </div>
+
+    
+            </section>
+
+
+
+
+            <header class="pageHeader">
+
+                <div>
+                    <h1>Student Management</h1>
+                    <p>Manage your students easily.</p>
+                </div>
+
+            </header>
+
+
+            <!-- ================= LOGIN ================= -->
+            <section id="loginSection">
+                <h2>Login</h2>
+
+                <p>
+                    <label>Email:</label><br>
+
+                    <input
+                        id="email"
+                        type="email"
+                        placeholder="Enter your email">
+                </p>
+
+                <p>
+                    <label>Password:</label><br>
+
+                    <input
+                        id="password"
+                        type="password"
+                        placeholder="Enter your password">
+                </p>
+
+                <button id="loginBtn">
+                    Login
+                </button>
+
+            </section>
+
+
+            <!-- ================= STUDENT SECTION ================= -->
+            <section id="studentSection">
+                <!-- Search -->
+                <div class="searchArea">
+                    <div class = "searchHeader">
+                        <div>
+                            <h3>Search student</h3>
+                            <p>Find a student by name. age, course.</p>
+
+                        </div>
+                        <span id = "studentCount">0 student</span>
+
+                    </div>
+
+                    <input
+                        id="searchInput"
+                        type="text"
+                        placeholder="Search student...">
+
+                </div>
+
+
+                <!-- Student Form -->
+                <div class="studentForm">
+                    <h2>Add Student</h2>
+
+                    <div class="formGrid">
+
+                        <div>
+                            <label>Name</label>
+
+                            <input
+                                id="name"
+                                type="text"
+                                placeholder="Enter student name"
+                            >
+                        </div>
+
+
+                        <div>
+                            <label>Age</label>
+
+                            <input
+                                id="age"
+                                type="number"
+                                placeholder="Enter age"
+                            >
+                        </div>
+
+
+                        <div>
+                            <label>Course</label>
+
+                            <input
+                                id="course"
+                                type="text"
+                                placeholder="Enter course"
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <!-- Buttons -->
+
+                    <div class="buttonGroup">
+
+                        <button id="addBtn">
+                            Add Student
+                        </button>
+
+                        <button id="resetBtn">
+                            Reset
+                        </button>
+
+                        <button id="sortAscBtn">
+                            Sort A-Z
+                        </button>
+
+                        <button id="sortDescBtn">
+                            Sort Z-A
+                        </button>
+
+                        <button id="deleteAllBtn">
+                            Delete All
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Student Information -->
+
+                <div class="studentInformation">
+
+                    <h2>Student Information</h2>
+
+                    <div id="output">
+                        No student added yet.
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Settings Page -->
+            <section id="settingsPage">
+                <div class="pageHeader">
+
+                    <div>
+                        <h1>Settings</h1>
+                        <p>Manage your system settings.</p>
+                    </div>
+
+                </div>
+
+                <div class="settingsCard">
+                    <h2>System Settings</h2>
+                    <p>Settings will be available here in the future.</p>
+
+                </div>
+
+            </section>
+
+
+
+        </main>
+
+    </div>
+
+
+    <!-- Supabase -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Your JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

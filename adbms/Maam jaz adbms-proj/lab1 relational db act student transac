@@ -1,0 +1,31 @@
+CREATE TABLE transac (
+srcode VARCHAR(10) PRIMARy KEY,
+student_name VARCHAR(50),
+semester VARCHAR(20),
+school_year VARCHAR(20),
+total_amount DECIMAL(10, 2)
+);
+
+CREATE TABLE payment (
+payment_id INT PRIMARY KEY,
+srcode VARCHAR(10),
+amount_paid DECIMAL(10, 2),
+payment_method VARCHAR(20),
+payment_date DATE,
+
+FOREIGN KEY(srcode) REFERENCES transac(srcode)
+);
+
+INSERT INTO transac VALUES
+('24-45637', 'John Jv', '1st Semester', '2025-2026', 10000.00),
+('24-48786', 'Allyza', '2nd Semester', '2025-2026', 11000.00),
+('24-44283', 'Emilla', '1st Semester', '2025-2026', 8000.00),
+('24-42687', 'Rafael', '2nd Semester', '2025-2026', 10000.00),
+('24-40092', 'Jake', '1st Semester', '2025-2026', 10000.00);
+
+INSERT INTO payment VALUES
+(1, '24-45637', 11000.00, 'GCASH', '2025-07-08'),
+(2, '24-48786', 11000.00, 'CASH', '2025-07-08'),
+(3, '24-44283', 11000.00, 'CASH', '2025-07-08'),
+(4, '24-42687', 11000.00, 'GCASH', '2025-07-08'),
+(5, '24-40092', 11000.00, 'GCASH', '2025-07-08');
